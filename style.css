@@ -93,7 +93,7 @@ body {
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  width: 112px;
+  width: 138px;
   color: var(--brand-ink);
   text-decoration: none;
   border-radius: 8px;
@@ -112,7 +112,7 @@ body {
 
 .brand-svg {
   display: block;
-  width: 112px;
+  width: 138px;
   height: auto;
 }
 
@@ -1142,6 +1142,11 @@ body.using-keyboard .content-heading:focus-visible {
     padding: 0 24px;
   }
 
+  .brand-logo,
+  .brand-svg {
+    width: 118px;
+  }
+
   .topnav {
     gap: 14px;
   }
@@ -1165,11 +1170,11 @@ body.using-keyboard .content-heading:focus-visible {
   }
 
   .brand-logo {
-    width: 92px;
+    width: 112px;
   }
 
   .brand-svg {
-    width: 92px;
+    width: 112px;
   }
 
   .topnav {
