@@ -96,6 +96,7 @@
 
   // State Machine
   let heldId = null;
+  let activeTargetId = null;
   let isAnimating = false;
   let queuedAction = null; // container id string, or CLOSE_ACTION
   let metrics = null;
@@ -356,12 +357,13 @@
   }
 
   /**
-   * Sync active navbar button highlight
+   * Sync active navbar button highlight & toggle state
    */
   function updateActiveNav(activeId) {
     navButtons.forEach((btn) => {
       const isMatch = activeId !== null && btn.dataset.pick === activeId;
       btn.classList.toggle('is-active', isMatch);
+      btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
       if (isMatch) {
         btn.setAttribute('aria-current', 'true');
       } else {
@@ -602,15 +604,18 @@
    */
   async function runCloseSequence() {
     if (!heldId) {
+      activeTargetId = null;
       isAnimating = false;
       return;
     }
 
     if (isReducedMotion()) {
+      activeTargetId = null;
       runInstantClose();
       return;
     }
 
+    activeTargetId = null;
     isAnimating = true;
     const prev = await returnHeldContainer();
 
@@ -647,10 +652,12 @@
     if (!target) return;
 
     if (isReducedMotion()) {
+      activeTargetId = targetId;
       runInstantPick(targetId);
       return;
     }
 
+    activeTargetId = targetId;
     isAnimating = true;
     const openDims = { w: metrics.openW, h: metrics.openH, d: metrics.openD };
 
@@ -741,17 +748,28 @@
   }
 
   /**
-   * Public entry point to pick a container
+   * Public entry point to pick (or toggle-close from navbar) a container
    */
-  function requestPick(targetId) {
+  function requestPick(targetId, allowToggle = false) {
     if (!containerMap.has(targetId)) return;
 
     if (isAnimating) {
-      queuedAction = targetId;
+      if (
+        allowToggle &&
+        (queuedAction === targetId || (queuedAction === null && activeTargetId === targetId))
+      ) {
+        queuedAction = CLOSE_ACTION;
+      } else {
+        queuedAction = targetId;
+      }
       return;
     }
 
     if (heldId === targetId) {
+      if (allowToggle) {
+        runCloseSequence();
+        return;
+      }
       const current = containerMap.get(targetId);
       if (current && current.headingEl) {
         current.headingEl.focus({ preventScroll: true });
@@ -774,7 +792,7 @@
     runCloseSequence();
   }
 
-  // Bind container triggers and navbar buttons
+  // Bind container triggers and navbar buttons (navbar buttons toggle closed if already active)
   pickTriggers.forEach((el) => {
     el.addEventListener('click', (event) => {
       const targetId = el.dataset.pick;
@@ -782,7 +800,8 @@
       if (el.tagName === 'A') {
         event.preventDefault();
       }
-      requestPick(targetId);
+      const isNavBtn = el.classList.contains('nav-btn');
+      requestPick(targetId, isNavBtn);
     });
   });
 
@@ -831,6 +850,7 @@
   });
 
   // Initial closed home layout (no auto-pick on load)
+  updateActiveNav(null);
   layoutScene(true);
   window.addEventListener('load', () => {
     layoutScene(true);
