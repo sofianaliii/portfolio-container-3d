@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Portfolio Depot — Sofian Ali</title>
+  <meta name="description" content="Interactive 3D CSS shipping container claw portfolio for Sofian Ali, Creative Developer.">
+
+  <!-- Free Fonts: Clash Display & Cabinet Grotesk (Fontshare) + Instrument Serif Italic (Google Fonts) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,500,700,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="depot-app" id="top">
+    <!-- Part 1: 72px Navigation Bar -->
+    <header class="topbar" role="banner">
+      <a class="brand-logo" href="#top" data-action="home" aria-label="Sofian Ali — Return to depot home">
+        <!-- Bubbly SVG wordmark for "sofian." (warna mengikuti var(--brand-ink) di theme.css) -->
+        <svg class="brand-svg" viewBox="0 0 180 48" width="112" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g fill="currentColor">
+            <!-- s -->
+            <path d="M13.5 17.2C18.8 17.2 22.8 19.3 23.6 22.1C24.2 24.1 22.8 26.1 20.6 26.1C19 26.1 17.9 25.3 16.7 24.7C15.7 24.2 14.6 23.9 13.4 23.9C11.9 23.9 10.9 24.4 10.9 25.2C10.9 26.1 12.1 26.5 14.5 26.9C19.6 27.7 24.5 29.1 24.5 34C24.5 38.4 20 41.1 13.4 41.1C7.6 41.1 3.3 38.9 2.3 35.8C1.7 33.8 3.1 31.8 5.3 31.8C6.9 31.8 8 32.7 9.4 33.4C10.5 34 11.9 34.4 13.4 34.4C15.1 34.4 16.2 33.9 16.2 33C16.2 32.1 15 31.6 12.5 31.2C7.3 30.3 2.8 29 2.8 24.2C2.8 19.9 7.2 17.2 13.5 17.2Z"/>
+            <!-- o -->
+            <path d="M40.6 17.2C48.3 17.2 53.7 22.2 53.7 29.1C53.7 36.1 48.3 41.1 40.6 41.1C32.9 41.1 27.5 36.1 27.5 29.1C27.5 22.2 32.9 17.2 40.6 17.2ZM40.6 25.1C38.4 25.1 37 26.8 37 29.1C37 31.5 38.4 33.2 40.6 33.2C42.8 33.2 44.2 31.5 44.2 29.1C44.2 26.8 42.8 25.1 40.6 25.1Z"/>
+            <!-- f -->
+            <path d="M71.8 8C74.5 8 76.4 9.7 76.4 12.1C76.4 14.5 74.6 16 72.1 16H70.4C69.1 16 68.5 16.6 68.5 17.8V18.4H72.3C74.7 18.4 76.4 20.1 76.4 22.4C76.4 24.7 74.7 26.4 72.3 26.4H68.5V35.2C68.5 38.2 66.2 40.4 63.3 40.4C60.4 40.4 58.1 38.2 58.1 35.2V26.4H56.4C54 26.4 52.3 24.7 52.3 22.4C52.3 20.1 54 18.4 56.4 18.4H58.1V17.4C58.1 11.4 62.6 8 69.8 8H71.8Z"/>
+            <!-- i -->
+            <rect x="79.5" y="17.8" width="10.4" height="22.6" rx="5.2"/>
+            <circle cx="84.7" cy="10.8" r="5.3"/>
+            <g transform="translate(-6.5, 0)">
+              <!-- a -->
+              <path d="M111.4 17.3C114.4 17.3 116.8 18.5 118.4 20.4C119 18.6 120.8 17.4 123.1 17.4C126 17.4 128.2 19.6 128.2 22.5V35.2C128.2 38.2 126 40.4 123.1 40.4C120.7 40.4 118.9 39.1 118.3 37.2C116.7 39.3 114.1 40.6 111 40.6C105.1 40.6 100.7 35.7 100.7 29C100.7 22.3 105.2 17.3 111.4 17.3ZM114.5 25.3C112.4 25.3 110.9 26.9 110.9 29C110.9 31.1 112.4 32.7 114.5 32.7C116.6 32.7 118.1 31.1 118.1 29C118.1 26.9 116.6 25.3 114.5 25.3Z"/>
+              <!-- n -->
+              <path d="M138.3 17.4C140.7 17.4 142.5 18.7 143.1 20.6C144.8 18.4 147.6 17.2 150.9 17.2C156.9 17.2 160.8 21.3 160.8 27.6V35.2C160.8 38.2 158.6 40.4 155.6 40.4C152.6 40.4 150.4 38.2 150.4 35.2V28.7C150.4 26.4 149.1 25.1 147.1 25.1C145 25.1 143.6 26.5 143.6 28.9V35.2C143.6 38.2 141.4 40.4 138.4 40.4C135.4 40.4 133.2 38.2 133.2 35.2V22.5C133.2 19.6 135.4 17.4 138.3 17.4Z"/>
+              <!-- bubbly accent dot -->
+              <circle cx="172.6" cy="35" r="5.4"/>
+            </g>
+          </g>
+          <!-- Subtle glossy bubble highlights -->
+          <g class="brand-gloss">
+            <ellipse cx="84.7" cy="9.2" rx="2.2" ry="1.1"/>
+            <ellipse cx="166.1" cy="33.3" rx="2.2" ry="1.1"/>
+          </g>
+        </svg>
+      </a>
+
+      <nav class="topnav" aria-label="Portfolio sections">
+        <button type="button" class="nav-btn" data-pick="portfolio">Hello</button>
+        <button type="button" class="nav-btn" data-pick="work">Work</button>
+        <button type="button" class="nav-btn" data-pick="about">About</button>
+        <button type="button" class="nav-btn" data-pick="process">Process</button>
+        <button type="button" class="nav-btn" data-pick="toolkit">Tools</button>
+        <button type="button" class="nav-btn" data-pick="services">Services</button>
+        <button type="button" class="nav-btn" data-pick="contact">Contact</button>
+      </nav>
+
+      <a class="cta-talk" href="mailto:sofianaliii26@gmail.com">
+        Let's Talk <span class="cta-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Part 2: Full-Height Interactive Stage -->
+    <main class="stage" id="stage" aria-label="The Portfolio Depot interactive 3D shipping container stage">
+      <!-- Top-left status line -->
+      <p class="depot-status">
+        SOFIAN ALI'S DEPOT · <span class="status-highlight">7 CONTAINERS</span> · 2026
+      </p>
+
+      <!-- Giant Backdrop Word -->
+      <div class="backdrop-word" aria-hidden="true">PORTFOLIO</div>
+
+      <!-- Rail & Toy-Crane Robot Claw -->
+      <div class="rail-track" aria-hidden="true">
+        <div class="rail-bar"></div>
+        <div class="rail-dashes"></div>
+      </div>
+
+      <div class="claw-rig" id="clawRig" aria-hidden="true">
+        <div class="claw-carriage">
+          <span class="carriage-wheel"></span>
+          <span class="carriage-wheel"></span>
+        </div>
+        <div class="claw-rod" id="clawRod"></div>
+        <div class="claw-head" id="clawHead">
+          <div class="claw-head-core">
+            <span class="head-bolt"></span>
+            <span class="head-bolt"></span>
+          </div>
+          <div class="claw-fingers" id="clawFingers">
+            <div class="claw-finger claw-finger-left">
+              <div class="finger-arm"></div>
+              <div class="finger-tip"></div>
+            </div>
+            <div class="claw-finger claw-finger-right">
+              <div class="finger-arm"></div>
+              <div class="finger-tip"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Shipping Containers Layer -->
+      <div class="scene-3d" id="scene3d">
+        <!-- Container 1: PORT / FOLIO -->
+        <article class="container-wrap" id="container-portfolio" data-id="portfolio">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">01 / HELLO</p>
+                  <h2 class="content-heading" tabindex="-1">Hi, I'm <em>Sofian Ali.</em></h2>
+                  <p class="content-body">
+                    I'm a Creative Developer crafting tactile web experiences and expressive interactive products. Pick any container below to explore my work, process, and toolkit.
+                  </p>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>PORT</span><span>FOLIO</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Portfolio container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>PORT</span><span>FOLIO</span></div>
+                    <span class="door-tag" aria-hidden="true">SOFIAN</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Portfolio container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="portfolio" aria-label="Pick container 1: Portfolio — Hi, I'm Sofian Ali"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 2: THE / WORK -->
+        <article class="container-wrap" id="container-work" data-id="work">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">02 / SELECTED WORK</p>
+                  <h2 class="content-heading" tabindex="-1">The <em>work.</em></h2>
+                  <ul class="work-list">
+                    <li><strong>Zenwood Keyboard</strong> <span class="sep">·</span> Interactive 3D mechanical board builder</li>
+                    <li><strong>Retro Portfolio Machine</strong> <span class="sep">·</span> Tactile arcade showcase &amp; motion study</li>
+                    <li><strong>Portfolio Console</strong> <span class="sep">·</span> Hardware-inspired case archive &amp; launcher</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>THE</span><span>WORK</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close The Work container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>THE</span><span>WORK</span></div>
+                    <span class="door-tag" aria-hidden="true">02</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close The Work container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="work" aria-label="Pick container 2: The Work — Selected projects"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 3: ABOUT / ME -->
+        <article class="container-wrap" id="container-about" data-id="about">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">03 / ABOUT ME</p>
+                  <h2 class="content-heading" tabindex="-1">A little <em>about</em> me.</h2>
+                  <p class="content-body">
+                    I pair industrial clarity with playful interaction design to turn ambitious ideas into memorable, fast-shipping interfaces.
+                  </p>
+                  <div class="stats-row" aria-label="Highlights">
+                    <div class="stat-item"><span class="stat-val">50+</span><span class="stat-lbl">Apps built</span></div>
+                    <div class="stat-item"><span class="stat-val">30+</span><span class="stat-lbl">Brands</span></div>
+                    <div class="stat-item"><span class="stat-val">8 yrs</span><span class="stat-lbl">Crafting UI</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>ABOUT</span><span>ME</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close About Me container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>ABOUT</span><span>ME</span></div>
+                    <span class="door-tag" aria-hidden="true">03</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close About Me container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="about" aria-label="Pick container 3: About Me — Background and stats"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 4: PRO / CESS -->
+        <article class="container-wrap" id="container-process" data-id="process">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">04 / PROCESS</p>
+                  <h2 class="content-heading" tabindex="-1">How I <em>build.</em></h2>
+                  <ol class="process-list">
+                    <li><span class="step-num">01</span> <strong>Talk</strong> — Align on goals, story, and product constraints.</li>
+                    <li><span class="step-num">02</span> <strong>Sketch</strong> — Prototype tactile layout and motion rhythms.</li>
+                    <li><span class="step-num">03</span> <strong>Build &amp; launch</strong> — Ship accessible, razor-sharp code.</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>PRO</span><span>CESS</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Process container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>PRO</span><span>CESS</span></div>
+                    <span class="door-tag" aria-hidden="true">04</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Process container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="process" aria-label="Pick container 4: Process — How I build"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 5: TOOL / KIT -->
+        <article class="container-wrap" id="container-toolkit" data-id="toolkit">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">05 / TOOLKIT</p>
+                  <h2 class="content-heading" tabindex="-1">What's in <em>the box.</em></h2>
+                  <ul class="chip-list" aria-label="Tools and technologies">
+                    <li class="chip">Figma</li>
+                    <li class="chip">Claude</li>
+                    <li class="chip">React</li>
+                    <li class="chip">CSS</li>
+                    <li class="chip">Motion</li>
+                    <li class="chip">Prototyping</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>TOOL</span><span>KIT</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Toolkit container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>TOOL</span><span>KIT</span></div>
+                    <span class="door-tag" aria-hidden="true">05</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Toolkit container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="toolkit" aria-label="Pick container 5: Toolkit — What's in the box"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 6: WHAT / I DO -->
+        <article class="container-wrap" id="container-services" data-id="services">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">06 / WHAT I DO</p>
+                  <h2 class="content-heading" tabindex="-1">What I <em>do.</em></h2>
+                  <ul class="chip-list" aria-label="Services">
+                    <li class="chip">Interaction design</li>
+                    <li class="chip">Motion design</li>
+                    <li class="chip">Prototyping</li>
+                    <li class="chip">UI / UX design</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>WHAT</span><span>I DO</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close What I Do container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>WHAT</span><span>I DO</span></div>
+                    <span class="door-tag" aria-hidden="true">06</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close What I Do container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="services" aria-label="Pick container 6: What I do — Services and specialties"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Container 7: SAY / HELLO -->
+        <article class="container-wrap" id="container-contact" data-id="contact">
+          <div class="container-lift">
+            <div class="cuboid">
+              <div class="face face-back">
+                <div class="container-content" inert>
+                  <p class="content-kicker">07 / SAY HELLO</p>
+                  <h2 class="content-heading" tabindex="-1">Got an <em>idea?</em></h2>
+                  <p class="content-body">
+                    Available for creative product builds, design engineering, and interactive prototypes.
+                  </p>
+                  <a class="contact-pill" href="mailto:sofianaliii26@gmail.com">
+                    sofianaliii26@gmail.com <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+              <div class="face face-left"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-right"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-top"><div class="face-outer"></div><div class="face-inner"></div></div>
+              <div class="face face-bottom"><div class="face-outer"></div><div class="face-inner"></div></div>
+
+              <div class="face face-front">
+                <div class="door door-left">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>SAY</span><span>HELLO</span></div>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Say Hello container and return to depot" inert></button>
+                  </div>
+                </div>
+                <div class="door door-right">
+                  <div class="door-outer">
+                    <div class="door-label" aria-hidden="true"><span>SAY</span><span>HELLO</span></div>
+                    <span class="door-tag" aria-hidden="true">07</span>
+                  </div>
+                  <div class="door-inner">
+                    <button type="button" class="door-close-trigger" title="Close container" aria-label="Close Say Hello container and return to depot" inert></button>
+                  </div>
+                </div>
+                <button type="button" class="container-trigger" data-pick="contact" aria-label="Pick container 7: Say Hello — Contact email"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bottom-center cue pill -->
+      <div class="cue-pill" aria-hidden="true">PICK A CONTAINER ↓</div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

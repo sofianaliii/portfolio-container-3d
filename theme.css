@@ -1,0 +1,150 @@
+/* ==========================================================================
+   THEME & COLOR TOKENS — The Portfolio Depot
+   ==========================================================================
+   Pusat pengaturan seluruh warna website.
+   Ubah nilai variabel di file ini kapan saja untuk mengganti tema background,
+   navbar, rail/claw, atau warna masing-masing kontainer secara instan.
+
+   Tips Kustomisasi Kontainer:
+   Setiap kontainer cukup mengatur 3 variabel utama:
+     --c-base   : Warna utama permukaan kontainer (efek 3D, sisi gelap,
+                  garis corrugated ribs, dan border diturunkan otomatis
+                  lewat color-mix() di style.css)
+     --c-ink    : Warna teks label 2 baris & tag sudut pada pintu kontainer
+     --c-accent : Warna aksen heading italic, kicker, & indikator di dalam kontainer
+   ========================================================================== */
+
+:root {
+  /* --- Warna Dasar Utilitas (dipakai color-mix untuk shading otomatis) --- */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* --- 1. Background Stage (Gradien Abu-Abu Sejuk / Periwinkle Lembut) --- */
+  --bg-top: #dadde8;
+  --bg-mid: #dcdfea;
+  --bg-bottom: #e2e5ef;
+
+  /* --- 2. Blueprint Grid & Teks Latar "PORTFOLIO" --- */
+  --grid-line: rgba(255, 255, 255, 0.45);
+  --backdrop-ink: #ffffff;
+  --backdrop-shadow: rgba(17, 19, 24, 0.08);
+
+  /* --- 3. Navbar, Logo, Status Line & Pill Bawah --- */
+  --page-ink: #1a1d24;
+  --brand-ink: #111318;
+  --brand-gloss: rgba(255, 255, 255, 0.24);
+  --nav-ink: #1a1d24;
+  --nav-ink-hover: #111318;
+  --nav-indicator: #111318;
+  --cta-ink: #111318;
+  --cta-ink-hover: #4b5563;
+
+  --status-ink: #1a1d24;
+  --status-muted: #6b7280;
+
+  --cue-bg: rgba(255, 255, 255, 0.62);
+  --cue-border: rgba(17, 19, 24, 0.14);
+  --cue-ink: #1a1d24;
+  --cue-shadow: rgba(17, 19, 24, 0.09);
+
+  /* --- 4. Fokus Aksesibilitas (Keyboard Focus Ring) --- */
+  --focus-ring-light: #111318;
+  --focus-ring-dark: #f5f7fa;
+
+  /* --- 5. Rail & Robot Claw (Metallic Silver / Chrome) --- */
+  --metal-hi: #f2f4f7;
+  --metal-mid: #c8cdd6;
+  --metal-lo: #8d94a0;
+  --metal-edge-light: rgba(255, 255, 255, 0.92);
+  --metal-edge-dark: rgba(74, 82, 96, 0.45);
+  --metal-dash: rgba(94, 102, 118, 0.36);
+  --metal-shadow: rgba(17, 24, 39, 0.2);
+  --metal-shadow-soft: rgba(17, 24, 39, 0.14);
+  --metal-inset-dark: rgba(68, 76, 90, 0.34);
+  --metal-bolt-hi: #aeb5c2;
+  --metal-bolt-lo: #4b5260;
+  --claw-pad: #2b303a;
+
+  /* --- 6. Bayangan Lantai Kontainer --- */
+  --pile-shadow: rgba(17, 24, 39, 0.22);
+
+  /* --- 7. Interior Dinding Dalam Kontainer (Saat Pintu Terbuka) --- */
+  --inner-wall: #111622;
+  --inner-wall-deep: #0a0e17;
+  --inner-wall-glow: rgba(255, 255, 255, 0.06);
+  --inner-rib-light: rgba(255, 255, 255, 0.036);
+  --inner-rib-dark: rgba(0, 0, 0, 0.26);
+  --inner-border: rgba(255, 255, 255, 0.08);
+  --inner-vignette: rgba(0, 0, 0, 0.68);
+  --inner-heading: #f5f7fa;
+  --inner-text: #d7dee9;
+  --inner-text-muted: #b8c2d1;
+  --inner-surface: rgba(255, 255, 255, 0.06);
+  --inner-surface-border: rgba(255, 255, 255, 0.12);
+  --inner-chip-bg: rgba(255, 255, 255, 0.09);
+  --inner-chip-border: rgba(255, 255, 255, 0.18);
+  --inner-pill-border: rgba(255, 255, 255, 0.24);
+  --inner-pill-shadow: rgba(0, 0, 0, 0.35);
+
+  /* --- 8. Tipografi & Kurva Gerak --- */
+  --font-display: 'Clash Display', 'Cabinet Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Cabinet Grotesk', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --ease-crane: cubic-bezier(0.55, 0, 0.25, 1);
+  --ease-door: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --ease-finger: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ==========================================================================
+   PALET 7 KONTAINER 3D
+   Ubah cukup --c-base, --c-ink, dan --c-accent pada masing-masing kontainer.
+   ========================================================================== */
+
+/* 1. PORT / FOLIO — Navy Slate */
+#container-portfolio {
+  --c-base: #252e42;
+  --c-ink: #f5f7fa;
+  --c-accent: #9db4e0;
+}
+
+/* 2. THE / WORK — Cool Silver Grey */
+#container-work {
+  --c-base: #b9c0c8;
+  --c-ink: #111318;
+  --c-accent: #d2d8e0;
+}
+
+/* 3. ABOUT / ME — Matte Charcoal Black */
+#container-about {
+  --c-base: #1b1d20;
+  --c-ink: #f5f7fa;
+  --c-accent: #d8dde6;
+}
+
+/* 4. PRO / CESS — Warm Taupe Stone */
+#container-process {
+  --c-base: #9e988d;
+  --c-ink: #f5f5f2;
+  --c-accent: #dad2c5;
+}
+
+/* 5. TOOL / KIT — Muted Sage Grey */
+#container-toolkit {
+  --c-base: #9aa69b;
+  --c-ink: #111318;
+  --c-accent: #c1d1c2;
+}
+
+/* 6. WHAT / I DO — Muted Terracotta Clay */
+#container-services {
+  --c-base: #996b5e;
+  --c-ink: #f5f3f0;
+  --c-accent: #dda798;
+}
+
+/* 7. SAY / HELLO — Dusty Steel Blue */
+#container-contact {
+  --c-base: #7f9bb0;
+  --c-ink: #111318;
+  --c-accent: #aac7dd;
+}
